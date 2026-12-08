@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="300" height="80" role="img" aria-label="GitHub Pro Search — باحث GitHub المحترف">
+  <title>GitHub Pro Search — باحث GitHub المحترف</title>
+  <defs>
+    <linearGradient id="gspShieldFull" x1="3" y1="2" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9f87ff"/>
+      <stop offset=".45" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#4b2ed2"/>
+    </linearGradient>
+    <style>
+      /* the wordmark follows the surface it sits on */
+      .gsp-name{fill:#18181b}
+      .gsp-sub{fill:#71717a}
+      @media (prefers-color-scheme: dark){
+        .gsp-name{fill:#ededef}
+        .gsp-sub{fill:#a1a1aa}
+      }
+    </style>
+  </defs>
+
+  <g transform="translate(6 11) scale(1.8125)">
+    <path fill="url(#gspShieldFull)" d="M15.1 2.15a2.3 2.3 0 0 1 1.8 0L27.1 6.37a2 2 0 0 1 1.3 1.87V15.9c0 6.9-4.9 12-11.6 14a2.2 2.2 0 0 1-1.6 0C8.5 27.9 3.6 22.8 3.6 15.9V8.24a2 2 0 0 1 1.3-1.87z"/>
+    <g fill="none" stroke="#fff" stroke-width="3.3" stroke-linecap="round">
+      <circle cx="18.4" cy="12.9" r="5"/>
+      <path d="M14.9 16.4 10.6 20.7"/>
+    </g>
+  </g>
+
+  <text class="gsp-name" x="78" y="38" font-size="24" font-weight="600" letter-spacing="-.3"
+        font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">GitHub Pro Search</text>
+  <text class="gsp-sub" x="78" y="61" font-size="15" font-weight="500"
+        font-family="'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif">باحث GitHub المحترف</text>
+</svg>
